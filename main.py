@@ -312,7 +312,7 @@ def main():
     memory = remove_old_calculator_turns(memory)
     save_json(MEMORY_PATH, memory)
 
-    print("SmolAssistant 1.4.2W")
+    print("SmolAssistant 1.2")
     print("Automatic web search + webpage extraction, Python calculator, and chat memory enabled.")
     print("Web extraction diagnostics and a fraction-aware calculator are included.")
     print("Type /exit to quit, /clear to clear saved conversation.\n")

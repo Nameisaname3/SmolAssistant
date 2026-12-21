@@ -1,0 +1,6 @@
+{
+  "model": "smol-assistant",
+  "ollama_url": "http://localhost:11434/api/chat",
+  "keep_alive": "1m",
+  "max_history_messages": 12
+}

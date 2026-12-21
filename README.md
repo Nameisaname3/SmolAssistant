@@ -12,7 +12,7 @@ Code generation, debugging assistance, and the nerdy stuff: ChatGPT by OpenAI �
 Project direction, testing, feature ideas, and decisions: Me (`Nameisaname3`)
 
 
-I may not have typed every line of code myself, but I did the testing on a 4GB RAM potato, found the gremlins, and decided what needed fixing. So I shall take some credit lol. 😭✌ (Hope your PC can render these emojis lol)
+I may not have typed every line of code myself, but I did the testing on a 4GB RAM potato, found the gremlins, and decided what needed fixing. So I shall take some credit lol. 😭✌
 ---------------------------------------------------------------------------------------------------------------------------
 
 TESTED ON

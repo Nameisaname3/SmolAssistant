@@ -1,10 +1,7 @@
 CHANGELOG
+----------------------------------------------------------------------------------------------------------------------------Added web page extraction
+-Added fraction calculation support to the calculator.
+---------------------------------------------------------------------------------------------------------------------------FEATURES
+----------------------------------------------------------------------------------------------------------------------------Dedicated python calculator with fraction calculation capability.
+-Web page extraction to use as context for questions.
 ---------------------------------------------------------------------------------------------------------------------------
-Literally nothing cuz this is the first version of SmolAssistant lol 😂---------------------------------------------------------------------------------------------------------------------------
-FEATURES
----------------------------------------------------------------------------------------------------------------------------
--Added better response for GENERAL questions (Like "What is dyslexia")
--Literally nothing else, newer versions will add web searching and dedicated python calculator.
----------------------------------------------------------------------------------------------------------------------------
-
-Bye!

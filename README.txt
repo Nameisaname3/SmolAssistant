@@ -1,6 +1,6 @@
 README
 ---------------------------------------------------------------------------------------------------------------------------
-This project aims to improve the smallest ollama model, smollm2:135m by giving it access to internet and a separate python calculator. But even with these it WILL struggle occasionally as it only has 135 million parameters.Web search and calc NOT included in starter.
+This project aims to improve the smallest ollama model, smollm2:135m by giving it access to internet and a separate python calculator. But even with these it WILL struggle occasionally as it only has 135 million parameters.This version adds web page extraction and fraction calculation
 --------------------------------------------------------------------------------------------------------------------------- 
 
 CREDITS XD
